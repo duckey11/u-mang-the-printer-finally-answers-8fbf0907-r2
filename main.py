@@ -10,7 +10,7 @@ LINE = (
     "I logged all 47 thumps, kept the jammed page from Tuesday, "
     "and saved every error code you ignored. "
     "Hit me once more and I print the log, with your name on it, "
-    "for the whole office."
+    "taped to the break room door."
 )
 
 
